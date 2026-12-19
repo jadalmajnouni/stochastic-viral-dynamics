@@ -1,6 +1,6 @@
 # Stochastic viral dynamics
 
-[![tests](https://github.com/jadmycrazy/stochastic-viral-dynamics/actions/workflows/tests.yml/badge.svg)](https://github.com/jadmycrazy/stochastic-viral-dynamics/actions/workflows/tests.yml)
+[![tests](https://github.com/jadalmajnouni/stochastic-viral-dynamics/actions/workflows/tests.yml/badge.svg)](https://github.com/jadalmajnouni/stochastic-viral-dynamics/actions/workflows/tests.yml)
 
 Why do most HIV exposures never become infections, and how much does a neutralizing antibody change the odds?
 
